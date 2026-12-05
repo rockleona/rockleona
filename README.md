@@ -24,11 +24,11 @@
 ## Me recently on GitHub
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1779](https://github.com/solvcon/solvcon/pull/1779) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-2. 💪 Opened PR [#1781](https://github.com/solvcon/solvcon/pull/1781) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-3. 💪 Opened PR [#1779](https://github.com/solvcon/solvcon/pull/1779) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-4. 🗣 Commented on [#1777](https://github.com/solvcon/solvcon/pull/1777#issuecomment-7407186270) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-5. ❌ Closed PR [#15](https://github.com/rockleona/modmesh/pull/15) in [rockleona/modmesh](https://github.com/rockleona/modmesh)
+1. 🎉 Merged PR [#1777](https://github.com/solvcon/solvcon/pull/1777) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+2. 🎉 Merged PR [#1779](https://github.com/solvcon/solvcon/pull/1779) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+3. 💪 Opened PR [#1781](https://github.com/solvcon/solvcon/pull/1781) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+4. 💪 Opened PR [#1779](https://github.com/solvcon/solvcon/pull/1779) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+5. 🗣 Commented on [#1777](https://github.com/solvcon/solvcon/pull/1777#issuecomment-7407186270) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
 <!--END_SECTION:activity-->
 
 
