@@ -24,11 +24,11 @@
 ## Me recently on GitHub
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#775](https://github.com/sciwork/swportal/pull/775#issuecomment-7684924220) in [sciwork/swportal](https://github.com/sciwork/swportal)
-2. 🎉 Merged PR [#1805](https://github.com/solvcon/solvcon/pull/1805) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-3. 💪 Opened PR [#1805](https://github.com/solvcon/solvcon/pull/1805) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-4. 🎉 Merged PR [#1781](https://github.com/solvcon/solvcon/pull/1781) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
-5. 🎉 Merged PR [#1797](https://github.com/solvcon/solvcon/pull/1797) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+1. 🗣 Commented on [#777](https://github.com/sciwork/swportal/pull/777#issuecomment-7729025382) in [sciwork/swportal](https://github.com/sciwork/swportal)
+2. 🗣 Commented on [#775](https://github.com/sciwork/swportal/pull/775#issuecomment-7684924220) in [sciwork/swportal](https://github.com/sciwork/swportal)
+3. 🎉 Merged PR [#1805](https://github.com/solvcon/solvcon/pull/1805) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+4. 💪 Opened PR [#1805](https://github.com/solvcon/solvcon/pull/1805) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
+5. 🎉 Merged PR [#1781](https://github.com/solvcon/solvcon/pull/1781) in [solvcon/solvcon](https://github.com/solvcon/solvcon)
 <!--END_SECTION:activity-->
 
 
